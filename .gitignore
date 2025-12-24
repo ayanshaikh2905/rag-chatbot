@@ -1,0 +1,74 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# ==============================
+# Machine Learning / AI
+# ==============================
+# Model artifacts
+*.pkl
+*.joblib
+*.pt
+*.onnx
+
+# FAISS index files
+*.faiss
+*.index
+
+# Embedding caches
+embeddings/
+vector_store/
+
+# ==============================
+# Data
+# ==============================
+# Raw documents (can be large / private)
+data/documents/
+!data/documents/.gitkeep
+
+# ==============================
+# Logs & temp files
+# ==============================
+logs/
+*.log
+*.tmp
+
+# ==============================
+# OS-specific
+# ==============================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ==============================
+# Editor / IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+
+# ==============================
+# Frontend
+# ==============================
+# Live Server / local build artifacts
+dist/
+node_modules/
+
+# ==============================
+# FastAPI / Uvicorn
+# ==============================
+*.pid
